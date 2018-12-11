@@ -1,6 +1,7 @@
-OpenStreetMap
-OSM data
-Digital divide
-Editors4computer
-Editors4phones
-BCr.map
+### Title
+### Abstract
+### Introduction
+### Methods
+### Results
+### Discussion
+### Conclusion
