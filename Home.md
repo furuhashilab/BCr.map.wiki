@@ -1,2 +1,2 @@
-Welcome to the BCr.map wiki!　
-こちらには今回の私の卒業研究で作成予定の「BCr.map」の話と、OpenStreetMapのデータ分析および改善点等に触れる。
+# Title:OpenStreetMapにおける効率的な地物デーやの追加と編集
+　　
