@@ -1,4 +1,4 @@
-### [Home](https://github.com/furuhashilab/BCr.map/wiki)
+## [Home](https://github.com/furuhashilab/BCr.map/wiki)
 ***
 
 ### 論文
