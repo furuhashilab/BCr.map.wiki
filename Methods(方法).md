@@ -1,3 +1,3 @@
-Methods(解析手法)
+Methods(方法)
 
 他の編集ツールとPWAを比較
