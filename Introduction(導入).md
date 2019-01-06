@@ -16,7 +16,8 @@
 ![https://wiki.openstreetmap.org/wiki/File:Osmdbstats2.png](https://wiki.openstreetmap.org/w/images/e/e3/Osmdbstats2.png)
 　また下記の線(Ways)、リレーション(Number of Relations)のみのデータ統計のグラフを見ると、リレーションに比べて線のデータが劇的に増えていることが読み取れる。上記のグラフからは点のデータ量が多すぎて発見しづらかったが、下記のグラフは線、つまり道路等のデータがOpenStreetMap上に着実に増えていることを示している。
 ![https://wiki.openstreetmap.org/wiki/File:Osmdbstats2Ways.png](https://wiki.openstreetmap.org/w/images/d/dc/Osmdbstats2Ways.png)
-#### 1.4.1 OpenStreetMapのデータ分析-時系列
+#### 1.4.1 OpenStreetMapのデータ分析-building
+　次のOpenStreetMapのデータ分析としては、"建物"つまりOpenStreetMap上での"building"データについて分析する。
 
 ### 1.5 OpenStreetMapの編集ツール紹介
 
