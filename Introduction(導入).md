@@ -32,17 +32,23 @@
 * モンゴルの山奥
 ![Mongolia-https://www.openstreetmap.org/#map=14/45.2946/97.2338](https://user-images.githubusercontent.com/13360878/50740889-41547280-1239-11e9-9aee-e3b1c4cb46a2.png)   
 
-　次に人がいないエリアは切り捨て、人がいる所には建物があるという前提で、人口集中地区における地図インフラ格差をOSM Analytics Toolを用いて分析する。OSM Analytics ToolsはHOT(Humanitarian OpenStreetMap Team)が開発したOpenStreetMapのマッピングの進捗度合いの視覚化及び分析ツールである。
+　次に人がいないエリアは切り捨て、人がいる所には建物があるという前提で、人口集中地区における地図インフラ格差をOSM Analytics Toolを用いて分析する。OSM Analytics ToolsはHOT(Humanitarian OpenStreetMap Team)が開発したOpenStreetMapのマッピングの進捗度合いの視覚化及び分析ツールである。　　
+
 * 全世界の"Building"タグが付いているデータ分布図
-![https://osm-analytics.org/#/](https://user-images.githubusercontent.com/13360878/50741167-f63c5e80-123c-11e9-9b67-6ec947a7ef08.png)  
+![https://osm-analytics.org/#/](https://user-images.githubusercontent.com/13360878/50741167-f63c5e80-123c-11e9-9b67-6ec947a7ef08.png)　　
+
 　全世界の分布図を見ると、建物データが多いエリアと少ないエリアが一目でわかる。人口がもっとも多い中国では、ヨーロッパ地域と比べて建物のデータ量が非常に少ない。また人口が2番目に多いインドにおいては、オランダの地図会社から古いインドの地図をOpenStreetMapに寄付された過去があり、当時、インドのOpenStreetMap上のデータが一気に増えた。それを踏まえてもインドにおける、OpenStreetMap上の建物データ量は人口に比べて十分では言えないことが上記の図からわかる。　　
 
 * ヨーロッパ周辺のOSM建物密度
-![https://osm-analytics.org/#/](https://user-images.githubusercontent.com/13360878/50741049-84174a00-123b-11e9-88c0-6f955d9b0561.png)
+![https://osm-analytics.org/#/](https://user-images.githubusercontent.com/13360878/50741049-84174a00-123b-11e9-88c0-6f955d9b0561.png)　　　
 * 特に建物密度の濃いフランスとドイツ
-![https://osm-analytics.org/#/](https://user-images.githubusercontent.com/13360878/50741052-85e10d80-123b-11e9-928f-0705e2c22515.png)
+![https://osm-analytics.org/#/](https://user-images.githubusercontent.com/13360878/50741052-85e10d80-123b-11e9-928f-0705e2c22515.png)　　　
+　ヨーロッパはOpenStreetMapの発祥の地だけあって、建物のデータ量が他のエリアと比べると目立って多い。特にフランス、ドイツ、オランダ、ベルギー、チェコ、スロバキアはヨーロッパの中でも非常に建物のデータが詰まっている。
+
 * 米国全域のOSM建物密度
-![https://osm-analytics.org/#/](https://user-images.githubusercontent.com/13360878/50741057-8b3e5800-123b-11e9-9bb3-99fe0a468d97.png)
+![https://osm-analytics.org/#/](https://user-images.githubusercontent.com/13360878/50741057-8b3e5800-123b-11e9-9bb3-99fe0a468d97.png)　　　　
+　米国はこのように見ると、ヨーロッパと比較すると建物のデータが少ないことがわかる。人口が密集しているカリフォルニア州(西南海岸沿い)やテキサス州、東海岸沿い地域に注目しても、まだまだデータ量としては不十分だ。また米国では大きな国道80号などに沿って、建物入力が進んでいることも確認できた。　　
+
 * アフリカ中心部のOSM建物密度
 ![https://osm-analytics.org/#/](https://user-images.githubusercontent.com/13360878/50741059-8f6a7580-123b-11e9-90ee-ea2eacd53497.png)
 * 日本周辺のOSM建物密度
