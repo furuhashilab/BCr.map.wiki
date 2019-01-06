@@ -16,9 +16,13 @@
 ![https://wiki.openstreetmap.org/wiki/File:Osmdbstats2.png](https://wiki.openstreetmap.org/w/images/e/e3/Osmdbstats2.png)
 　また下記の線(Ways)、リレーション(Number of Relations)のみのデータ統計のグラフを見ると、リレーションに比べて線のデータが劇的に増えていることが読み取れる。上記のグラフからは点のデータ量が多すぎて発見しづらかったが、下記のグラフは線、つまり道路等のデータがOpenStreetMap上に着実に増えていることを示している。
 ![https://wiki.openstreetmap.org/wiki/File:Osmdbstats2Ways.png](https://wiki.openstreetmap.org/w/images/d/dc/Osmdbstats2Ways.png)
-#### 1.4.1 OpenStreetMapのデータ分析- building
+#### 1.4.2 OpenStreetMapのデータ分析- building
 　次のOpenStreetMapのデータ分析として、"建物"つまりOpenStreetMap上での"building"データについて分析する。OpenStreetMap上にある"building"という属性(タグ)、つまり建物として登録されているデータは2019年1月6日00:58(UTC)現在、329,208,612個存在する。この約3億3千個の建物のデータは大量だとわかるが、簡単に世界人口が75億人だとして5人に1件建物があるとすると15億個の建物が実世界には存在することになる。もちろんこの5人に1件の建物を割り振る目安は強い根拠を持つものではなく、建物数は国や地域によって大きく異なるものであり、商業用施設など様々な建物が存在するわけだが、ここではこのOpenStreetMap上にある約3億3千個の建物が、実世界の全ての建物を網羅できているわけではないという例だと考えてもらいたい。全世界を対象にすると、データ量が莫大で感覚的にしかデータ量が掴めないため、次にエリア別の分析を行う。
 ![https://taginfo.openstreetmap.org/keys/building](https://user-images.githubusercontent.com/13360878/50740668-2bdd4980-1235-11e9-946a-6b17191cd9bd.png)　　
+
+#### 1.4.3 OpenStreetMapのデータ分析- エリア別
+　OpenStreetMap上のデータ分析をする際、どの地域かというエリアを意識した分析は非常に重要な観点である。なぜなら、そもそも人のいないエリアには建物や道といったものが実世界に存在しなく、そのため地図のデータ量も少なくなるからである。地図インフラ格差については、そもそもそのエリアに地図に記載すべき情報があるのか、人口密集地区だが地図上に情報がないというケースなのかを見極める必要がある。下の2つの地図は日本の東京エリアと、モンゴルの山奥のOpenStreetMapの比較である。結果は一目瞭然で、データ量の違いがわかる。
+
 
 　下記のグラフはOpenStreetMap上にある建物(building)データの世界分布地図である。
 ![https://taginfo.openstreetmap.org/keys/building#map](https://user-images.githubusercontent.com/13360878/50740665-23850e80-1235-11e9-9f56-33aa0a1ab13e.png)
