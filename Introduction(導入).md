@@ -54,7 +54,17 @@
 
 * 日本周辺のOSM建物密度
 ![https://osm-analytics.org/#/](https://user-images.githubusercontent.com/13360878/50741062-94c7c000-123b-11e9-8d1e-19c8ce3430c2.png)
-そして今回注目して日本の分析をする。手法としては、国土地理院の地理院地図を用いて人口集中地区 平成27年版(総務省統計局)レイヤーを重ねて各地域を比較する。
+関東などの人口密度が高いエリアの建物データが多いことは読み取れるが、次の章で日本におけるデータ分析を詳しく行う。
+
+#### 1.4.4 OpenStreetMapのデータ分析- 日本
+　日本におけるOpenStreetMapの建物データ分析として、国土地理院の地理院地図を用いて人口集中地区 平成27年版(総務省統計局)レイヤーを重ねて各地域を比較する。
+* 首都圏近郊の地理院地図
+![https://maps.gsi.go.jp/#9/35.639581/139.725258/&base=std&ls=std%7Cdid2015&blend=0&disp=11&lcd=did2015&vs=c1j0h0k0l0u0t0z0r0s0f1&d=vl](https://user-images.githubusercontent.com/13360878/50741067-9beece00-123b-11e9-97c2-70bec58153c5.png)
+
+* 首都圏近郊のOSM建物密度
+![https://osm-analytics.org/#/](https://user-images.githubusercontent.com/13360878/50741070-a27d4580-123b-11e9-810a-d2e3ba697414.png)
+
+* 
 
 ### 1.5 OpenStreetMapの編集ツール紹介
 
