@@ -34,7 +34,9 @@
 
 　次に人がいないエリアは切り捨て、人がいる所には建物があるという前提で、人口集中地区における地図インフラ格差をOSM Analytics Toolを用いて分析する。OSM Analytics ToolsはHOT(Humanitarian OpenStreetMap Team)が開発したOpenStreetMapのマッピングの進捗度合いの視覚化及び分析ツールである。
 * 全世界の"Building"タグが付いているデータ分布図
-![https://osm-analytics.org/#/](https://user-images.githubusercontent.com/13360878/50741167-f63c5e80-123c-11e9-9b67-6ec947a7ef08.png)
+![https://osm-analytics.org/#/](https://user-images.githubusercontent.com/13360878/50741167-f63c5e80-123c-11e9-9b67-6ec947a7ef08.png)  
+　全世界の分布図を見ると、建物データが多いエリアと少ないエリアが一目でわかる。人口がもっとも多い中国では、ヨーロッパ地域と比べて建物のデータ量が非常に少ない。また人口が2番目に多いインドにおいては、オランダの地図会社から古いインドの地図をOpenStreetMapに寄付された過去があり、当時、インドのOpenStreetMap上のデータが一気に増えた。それを踏まえてもインドにおける、OpenStreetMap上の建物データ量は人口に比べて十分では言えないことが上記の図からわかる。　　
+
 * ヨーロッパ周辺のOSM建物密度
 ![https://osm-analytics.org/#/](https://user-images.githubusercontent.com/13360878/50741049-84174a00-123b-11e9-88c0-6f955d9b0561.png)
 * 特に建物密度の濃いフランスとドイツ
