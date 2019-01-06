@@ -11,5 +11,4 @@
   
 ### 作品
 * [リポジトリ](https://github.com/furuhashilab/BCr.map)
-* [ソースコード](https://github.com/furuhashilab/BCr.map/blob/master/index.html)
-* [プロトタイプPWA](https://furuhashilab.github.io/BCr.map/)
+* [PWA](https://furuhashilab.github.io/BCr.map/)
