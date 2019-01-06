@@ -35,6 +35,16 @@
 　次に人がいないエリアは切り捨て、人がいる所には建物があるという前提で、人口集中地区における地図インフラ格差をOSM Analytics Toolを用いて分析する。OSM Analytics ToolsはHOT(Humanitarian OpenStreetMap Team)が開発したOpenStreetMapのマッピングの進捗度合いの視覚化及び分析ツールである。
 * 全世界の"Building"タグが付いているデータ分布図
 ![https://osm-analytics.org/#/](https://user-images.githubusercontent.com/13360878/50741167-f63c5e80-123c-11e9-9b67-6ec947a7ef08.png)
+* ヨーロッパ周辺のOSM建物密度
+![https://osm-analytics.org/#/](https://user-images.githubusercontent.com/13360878/50741049-84174a00-123b-11e9-88c0-6f955d9b0561.png)
+* 特に建物密度の濃いフランスとドイツ
+![https://osm-analytics.org/#/](https://user-images.githubusercontent.com/13360878/50741052-85e10d80-123b-11e9-928f-0705e2c22515.png)
+* 米国全域のOSM建物密度
+![https://osm-analytics.org/#/](https://user-images.githubusercontent.com/13360878/50741057-8b3e5800-123b-11e9-9bb3-99fe0a468d97.png)
+* アフリカ中心部のOSM建物密度
+![https://osm-analytics.org/#/](https://user-images.githubusercontent.com/13360878/50741059-8f6a7580-123b-11e9-90ee-ea2eacd53497.png)
+* 日本周辺のOSM建物密度
+![https://osm-analytics.org/#/](https://user-images.githubusercontent.com/13360878/50741062-94c7c000-123b-11e9-8d1e-19c8ce3430c2.png)
 
 ### 1.5 OpenStreetMapの編集ツール紹介
 
