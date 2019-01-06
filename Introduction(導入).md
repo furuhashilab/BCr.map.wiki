@@ -6,12 +6,13 @@
 
 #### 1.3 OpenStreetMapの歴史
 　そもそも“OpenStreetMap”とは、オープンでフリーな市民の草の根の力で作られる地図である。Wikipediaの地図版と呼ばれている。その理由としては、OpenStreetMapはボランティアのマッパーによって地図が作られているからだ。そんなOpenStreetMapは2004年に、スティーブ・コーストという人物が当初はイギリスに焦点を当てた地図作りのために作られた。そして2006年8月22日にOpenStreetMap Fundationが設立され、またこの年にJOSMというOpenStreetMapの編集ツールのバージョン１がリリースされた。2008年以降、OpenStreetMapに登録しているユーザー数は下記のグラフの通り、着実に増えている。
-![](https://wiki.openstreetmap.org/w/images/7/79/Osmdbstats1_users.png)
-　またデータとしては若干古い2015年版だが、下記のグラフは国別のユーザー数を示している。上位２０カ国のうち、ドイツ−アメリカ-ロシア-フランス-英国の順でユーザー数が多く、日本は16位という結果だった。
+![https://wiki.openstreetmap.org/wiki/File:Osmdbstats1_users.png](https://wiki.openstreetmap.org/w/images/7/79/Osmdbstats1_users.png)
+　またデータとしては若干古い2015年版だが、下記のグラフは国別のユーザー数を示している。上位２０カ国のうち、ドイツ−アメリカ-ロシア-フランス-英国の順でユーザー数が多く、日本は16位という結果であった。
 ![https://www.openstreetmap.org/user/SimonPoole/diary/40246](https://user-images.githubusercontent.com/13360878/50740154-c33e9e80-122d-11e9-93c3-4ff4bafb8c70.png)
 
 #### 1.4 OpenStreetMapのデータ分析
-　まずは下記のOpenStreetMapにおける、点(Nodes)、線(Ways)、リレーション(Number of Relations)のデータ統計のグラフから、全体的に、とりわけ点のデータが年々増えていることがわかる。
+　まずは下記のOpenStreetMapにおける、点(Nodes)、線(Ways)、リレーション(Number of Relations)のデータ統計のグラフから、全体的に、とりわけ点のデータが年々増えていることがわかる。2007年の10月から2008年の1月の約3ヶ月間にデータ量が大幅に増え、2009年からグラフ上で右肩上がりに通算データ量が増えていることが読み取れる。
+![https://wiki.openstreetmap.org/wiki/File:Osmdbstats2.png](https://wiki.openstreetmap.org/w/images/e/e3/Osmdbstats2.png)
 
 #### 1.5 OpenStreetMapの編集ツール紹介
 
