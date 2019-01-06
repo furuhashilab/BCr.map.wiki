@@ -58,13 +58,24 @@
 
 #### 1.4.4 OpenStreetMapのデータ分析- 日本
 　日本におけるOpenStreetMapの建物データ分析として、国土地理院の地理院地図を用いて人口集中地区 平成27年版(総務省統計局)レイヤーを重ねて各地域を比較する。
-* 首都圏近郊の地理院地図
+* 首都圏近郊の地理院地図(人口集中地区)
 ![https://maps.gsi.go.jp/#9/35.639581/139.725258/&base=std&ls=std%7Cdid2015&blend=0&disp=11&lcd=did2015&vs=c1j0h0k0l0u0t0z0r0s0f1&d=vl](https://user-images.githubusercontent.com/13360878/50741067-9beece00-123b-11e9-97c2-70bec58153c5.png)
 
 * 首都圏近郊のOSM建物密度
 ![https://osm-analytics.org/#/](https://user-images.githubusercontent.com/13360878/50741070-a27d4580-123b-11e9-810a-d2e3ba697414.png)
 
-* 
+* 名古屋、大阪周辺の地理院地図(人口集中地区)
+![https://maps.gsi.go.jp/#9/34.818903/136.117290/&base=std&ls=std%7Cdid2015&blend=0&disp=11&lcd=did2015&vs=c1j0h0k0l0u0t0z0r0s0f1&d=vl](https://user-images.githubusercontent.com/13360878/50741647-2b4baf80-1243-11e9-9d68-8d9995c87252.png)
+
+* 静岡、名古屋、大阪周辺のOSM建物密度
+![https://osm-analytics.org/#/](https://user-images.githubusercontent.com/13360878/50741073-ab6e1700-123b-11e9-9032-46bb8c4654cf.png)
+
+* 四国、九州の地理院地図(人口集中地区)
+![https://maps.gsi.go.jp/#8/32.528452/131.426718/&base=std&ls=std%7Cdid2015&blend=0&disp=11&lcd=did2015&vs=c1j0h0k0l0u0t0z0r0s0f1&d=vl](https://user-images.githubusercontent.com/13360878/50741076-b32dbb80-123b-11e9-9842-77ad5c676b85.png)
+
+* 四国、九州のOSM建物密度
+![https://osm-analytics.org/#/](https://user-images.githubusercontent.com/13360878/50741079-baed6000-123b-11e9-8082-07be8b1e00d7.png)
+
 
 ### 1.5 OpenStreetMapの編集ツール紹介
 
