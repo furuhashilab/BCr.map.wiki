@@ -78,6 +78,14 @@
 * 四国、九州のOSM建物密度
 ![https://osm-analytics.org/#/](https://user-images.githubusercontent.com/13360878/50741079-baed6000-123b-11e9-8082-07be8b1e00d7.png)
 
+* 熊本のOSM建物密度、2015年バージョン
+![https://osm-analytics.org/#/](https://user-images.githubusercontent.com/13360878/50741080-c0e34100-123b-11e9-8568-400a0670cf2e.png)
+
+* 熊本のOSM建物密度2016年バージョン
+![https://osm-analytics.org/#/](https://user-images.githubusercontent.com/13360878/50741081-c17bd780-123b-11e9-8a8e-82875d69abc8.png)
+九州、四国エリアの人口集中地区では熊本県の震災の影響が大きかったエリアのマッピングが進んでいることがわかる。これをOSM Analytics Toolの時間軸解析ツールを使って、いつの時期に入力されたのかを確認してみた。 2015年と2016年のデータ量の違いは一目でわかる。これは紛れもなく世界中のマッパーが協力して、震災後にOpenStreetMapの熊本エリアの建物データを一気に追加した成果である。　　　
+
+　今回OpenStreetMap上の建物データを分析して気が付いたことは、OpenStreetMapにおける建物のデータはヨーロッパが他のエリアと比較して非常に進んでいるということと、日本国内の人口集中地区(DID)におけるOpenStreetMapの建物のデータがまだまだ不足している箇所が発見できた。
 
 ### 1.5 OpenStreetMapの編集ツール紹介
 
