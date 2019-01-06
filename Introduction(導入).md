@@ -13,6 +13,8 @@
 ### 1.4 OpenStreetMapのデータ分析
 　まずは下記のOpenStreetMapにおける、点(Nodes)、線(Ways)、リレーション(Number of Relations)のデータ統計のグラフから、全体的に、とりわけ点のデータが年々増えていることがわかる。2007年の10月から2008年の1月の約3ヶ月間にデータ量が大幅に増え、2009年からグラフ上で右肩上がりに通算データ量が増えていることが読み取れる。
 ![https://wiki.openstreetmap.org/wiki/File:Osmdbstats2.png](https://wiki.openstreetmap.org/w/images/e/e3/Osmdbstats2.png)
+　また下記の線(Ways)、リレーション(Number of Relations)のみのデータ統計のグラフを見ると、リレーションに比べて線のデータが劇的に増えていることが読み取れる。上記のグラフからは点のデータ量が多すぎて発見しづらかったが、下記のグラフは線、つまり道路等のデータがOpenStreetMap上に着実に増えていることを示している。
+![https://wiki.openstreetmap.org/wiki/File:Osmdbstats2Ways.png](https://wiki.openstreetmap.org/w/images/d/dc/Osmdbstats2Ways.png)
 
 ### 1.5 OpenStreetMapの編集ツール紹介
 
