@@ -11,13 +11,15 @@
 ![https://www.openstreetmap.org/user/SimonPoole/diary/40246](https://user-images.githubusercontent.com/13360878/50740154-c33e9e80-122d-11e9-93c3-4ff4bafb8c70.png)
 
 ### 1.4 OpenStreetMapのデータ分析
-#### 1.4.1 OpenStreetMapのデータ分析-統計
+#### 1.4.1 OpenStreetMapのデータ分析- 統計
 　まずは下記のOpenStreetMapにおける、点(Nodes)、線(Ways)、リレーション(Number of Relations)のデータ統計のグラフから、全体的に、とりわけ点のデータが年々増えていることがわかる。2007年の10月から2008年の1月の約3ヶ月間にデータ量が大幅に増え、2009年からグラフ上で右肩上がりに通算データ量が増えていることが読み取れる。
 ![https://wiki.openstreetmap.org/wiki/File:Osmdbstats2.png](https://wiki.openstreetmap.org/w/images/e/e3/Osmdbstats2.png)
 　また下記の線(Ways)、リレーション(Number of Relations)のみのデータ統計のグラフを見ると、リレーションに比べて線のデータが劇的に増えていることが読み取れる。上記のグラフからは点のデータ量が多すぎて発見しづらかったが、下記のグラフは線、つまり道路等のデータがOpenStreetMap上に着実に増えていることを示している。
 ![https://wiki.openstreetmap.org/wiki/File:Osmdbstats2Ways.png](https://wiki.openstreetmap.org/w/images/d/dc/Osmdbstats2Ways.png)
-#### 1.4.1 OpenStreetMapのデータ分析-building
-　次のOpenStreetMapのデータ分析としては、"建物"つまりOpenStreetMap上での"building"データについて分析する。
+#### 1.4.1 OpenStreetMapのデータ分析- building
+　次のOpenStreetMapのデータ分析として、"建物"つまりOpenStreetMap上での"building"データについて分析する。OpenStreetMap上にある"building"という属性(タグ)、つまり建物として登録されているデータは2019年1月6日00:58(UTC)現在、329,208,612個存在する。
+
+
 
 ### 1.5 OpenStreetMapの編集ツール紹介
 
