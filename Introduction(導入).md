@@ -18,8 +18,9 @@
 ![https://wiki.openstreetmap.org/wiki/File:Osmdbstats2Ways.png](https://wiki.openstreetmap.org/w/images/d/dc/Osmdbstats2Ways.png)
 #### 1.4.1 OpenStreetMapのデータ分析- building
 　次のOpenStreetMapのデータ分析として、"建物"つまりOpenStreetMap上での"building"データについて分析する。OpenStreetMap上にある"building"という属性(タグ)、つまり建物として登録されているデータは2019年1月6日00:58(UTC)現在、329,208,612個存在する。
-
-
+![https://taginfo.openstreetmap.org/keys/building](https://user-images.githubusercontent.com/13360878/50740668-2bdd4980-1235-11e9-946a-6b17191cd9bd.png)
+　下記のグラフはOpenStreetMap上にある建物(building)データの世界分布地図である。
+![https://taginfo.openstreetmap.org/keys/building#map](https://user-images.githubusercontent.com/13360878/50740665-23850e80-1235-11e9-9f56-33aa0a1ab13e.png)
 
 ### 1.5 OpenStreetMapの編集ツール紹介
 
