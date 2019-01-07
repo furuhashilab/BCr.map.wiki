@@ -88,7 +88,7 @@
 　今回OpenStreetMap上の建物データを分析して気が付いたことは、OpenStreetMapにおける建物のデータはヨーロッパが他のエリアと比較して非常に進んでいるということと、日本国内の人口集中地区におけるOpenStreetMapの建物のデータがまだまだ不足している箇所があるということである。
 
 ### 1.5 OpenStreetMapの編集ツール紹介
-　OpenStreetMapの中の地図を編集するための編集ツールには、大きく分けてパソコン用とスマートフィン用がある。本論文では有名なOpenStreetMapの編集ツールとしてパソコン用の"JOSM"、"iD Editor"、"Field Papers"と、スマートフィン用の"maps.me"、"Mapillary"、 "OpenStreetCam"、"Go Map!!"、"Mapswipe"の紹介をする。パソコン用のOpenStreetMapの編集ツールには、2011年から2014年まで多く使用されたスタンドアローンタイプの"Potlatch 2"があるが、本論文では次世代の編集ツールの着目することから省く。
+　OpenStreetMapの中の地図を編集するための編集ツールには、大きく分けてパソコン用とスマートフィン用がある。本論文では有名なOpenStreetMapの編集ツールとしてパソコン用の"JOSM"、"iD Editor"、"Field Papers"と、スマートフィン用の"maps.me"、"Mapillary"、 "OpenStreetCam"、"Go Map!!"、"Mapswipe"の紹介をする。パソコン用のOpenStreetMapの編集ツールには、2011年から2014年まで多く使用されたスタンドアローンタイプの中級利用者向けの"Potlatch 2"があるが、本論文では次世代の編集ツールに着目することから省く。
 #### 1.5.1 OpenStreetMapの編集ツール紹介- JOSM
 #### 1.5.2 OpenStreetMapの編集ツール紹介- iD Editor
 #### 1.5.3 OpenStreetMapの編集ツール紹介- Field Papers
