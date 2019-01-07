@@ -85,9 +85,20 @@
 ![https://osm-analytics.org/#/](https://user-images.githubusercontent.com/13360878/50741081-c17bd780-123b-11e9-8a8e-82875d69abc8.png)
 九州、四国エリアの人口集中地区では熊本県の震災の影響が大きかったエリアのマッピングが進んでいることがわかる。これをOSM Analytics Toolの時間軸解析ツールを使って、いつの時期に入力されたのかを確認してみた。 2015年と2016年のデータ量の違いは一目でわかる。これは紛れもなく世界中のマッパーが協力して、震災後にOpenStreetMapの熊本エリアの建物データを一気に追加した成果である。　　　
 
-　今回OpenStreetMap上の建物データを分析して気が付いたことは、OpenStreetMapにおける建物のデータはヨーロッパが他のエリアと比較して非常に進んでいるということと、日本国内の人口集中地区(DID)におけるOpenStreetMapの建物のデータがまだまだ不足している箇所があるということである。
+　今回OpenStreetMap上の建物データを分析して気が付いたことは、OpenStreetMapにおける建物のデータはヨーロッパが他のエリアと比較して非常に進んでいるということと、日本国内の人口集中地区におけるOpenStreetMapの建物のデータがまだまだ不足している箇所があるということである。
 
 ### 1.5 OpenStreetMapの編集ツール紹介
+　OpenStreetMapの中の地図を編集するための編集ツールには、大きく分けてパソコン用とスマートフィン用がある。本論文では有名なOpenStreetMapの編集ツールとしてパソコン用の"JOSM"、"iD Editor"、"Field Papers"と、スマートフィン用の"maps.me
+"、"Mapillary"、"OpenStreetCam"、"Go Map!!"、"Mapswipe"の紹介をする。
+#### 1.5.1 OpenStreetMapの編集ツール紹介- JOSM
+#### 1.5.2 OpenStreetMapの編集ツール紹介- iD Editor
+#### 1.5.3 OpenStreetMapの編集ツール紹介- Field Papers
+#### 1.5.4 OpenStreetMapの編集ツール紹介- maps.me
+#### 1.5.5 OpenStreetMapの編集ツール紹介- Mapillary
+#### 1.5.6 OpenStreetMapの編集ツール紹介- OpenStreetCam
+#### 1.5.7 OpenStreetMapの編集ツール紹介- Go Map!!
+#### 1.5.8 OpenStreetMapの編集ツール紹介- Mapswipe
+
 
 ### 1.6 OpenStreetMapの編集ツールとデータ比較
 
