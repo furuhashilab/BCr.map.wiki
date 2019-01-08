@@ -134,6 +134,9 @@
 ![https://wiki.openstreetmap.org/wiki/Editor_usage_stats](https://user-images.githubusercontent.com/13360878/50817811-6bf11900-1368-11e9-9edc-96ed3f4af462.png)
 上記のグラフは各編集ツールにおける通算編集数を、全編集ツールを用いて行われた編集数とで比較したものである。このグラフから2010年〜2018年までJOSMが全体の7割前後という結果だとわかる。しかし2017年〜2018年はiD Editorが全体の3割弱を占める結果となり、今後の増加が予想される。　　　　
 
+* The plot is linear by market share of the major editors in percent and should be more easily comprehensible than logarithmic scales.
+![https://wiki.openstreetmap.org/wiki/Editor_usage_stats](https://user-images.githubusercontent.com/13360878/50817813-6d224600-1368-11e9-947d-6ae19c90af22.png)
+
 　全体の傾向として、パソコン用のスタンドアローンタイプの編集ツール(JOSM等)よりウェブブラウザベースの編集ツール(iD Editor)のチェンジセット数の方が全体に占める割合が近年は多いが、実際のデータの編集数ではJOSMが圧倒的に多いことがわかった。一度のチェンジセットで多くの編集作業をする際はJOSMのようなパソコン用のスタンドアローンタイプの編集ツールの方が人気がある。OpenStreetMapの各編集ツールのユーザー数、チェンジセット数、編集数と3つの観点からOpenStreetMapのデータ編集歴をたどると新たな発見をすることができた。
 
 ### 1.7 問題提起
