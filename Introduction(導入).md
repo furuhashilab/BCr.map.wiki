@@ -117,7 +117,18 @@
 　Mapswipeとは衛星画像を元に、地図を用いて人々を支援するため作られたアプリケーションである。MapswipeはiOSとAndroidの両方のアプリケーションを対応させている。機能としてはスワイプ作業で衛星画像をめくり、建物等が見えたらタップして建物がある印をつけることができる。そして割り振られたタスクが完了するまでスワイプを続け、建物を発見するゲーム感覚で操作できるツールである。Mapswipe内では、アカウントのレベルアップ機能もあるので非常にゲーム感がある。また１タスク終わるごとに「Good job!」とディスプレイに表示されるため、達成感と人道支援に貢献したという満足感が得られる。しかしMapswipeは、上記に紹介したような編集ツールとは異なり、OpenStreetMapの地図データ直接を編集したり、OpenStreetMapにストリートビューを追加できるわけではないので、直接的というよりは間接的にOpenStreetMapのデータ追加に貢献しているツールである。Mapswipeでの衛星画像チュックの対象エリアは、国境なき医師団等の派遣先のタスクが多い。Mapswipeで得られたデータはHumanitarian OSM Teamという団体が作ったHOT Tasking ManagerというOpenStreetMapのマッピングツールの対象エリアの絞り込みに活用されている。
 
 ### 1.6 OpenStreetMapの編集ツールとデータ分析
-　この章では、OpenStreetMapのデータはどの編集ツールを用いて作られたデータが多いのかを分析し、OpenStreetMapにおける編集ツールの使用状況の変化を時系列に追っていく。
+　この章では、OpenStreetMapのデータはどの編集ツールを用いて作られたデータが多いのかを分析し、OpenStreetMapにおける編集ツールの使用状況の変化やユーザー数を分析していく。
+* by number of users (distinct uids)
+![https://wiki.openstreetmap.org/wiki/Editor_usage_stats](https://user-images.githubusercontent.com/13360878/50817797-63004780-1368-11e9-896f-9f842ca2d879.png)
+![https://wiki.openstreetmap.org/wiki/Editor_usage_stats](https://user-images.githubusercontent.com/13360878/50817798-64ca0b00-1368-11e9-84b9-8a61112e2125.png)
+上記のグラフは各編集ツールにおけるユーザー登録をされたユーザー数を示している。このグラフから2009年〜2010年は全体の８割以上のユーザーが"Potlatch 0.x/1.x"を利用していることがわかる。2011年〜2013年では"Potlatch 2"のユーザー数が比較的多く、全体の５割以上である。2014年〜2018年では"iD Editor"のユーザー数が全体の中で一番多い。"JOSM"については2009年〜2018年の期間、全体の1〜2割程度のユーザー数にとどまっている。
+
+* by number of changesets
+![https://wiki.openstreetmap.org/wiki/Editor_usage_stats](https://user-images.githubusercontent.com/13360878/50817797-63004780-1368-11e9-896f-9f842ca2d879.png)
+![https://wiki.openstreetmap.org/wiki/Editor_usage_stats](https://user-images.githubusercontent.com/13360878/50817798-64ca0b00-1368-11e9-84b9-8a61112e2125.png)
+
+
+ 
 
 ### 1.7 問題提起
 
