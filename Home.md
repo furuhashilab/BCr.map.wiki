@@ -1,4 +1,4 @@
-# Title(題名):
+# Title(題名)
 ## OpenStreetMapにおける効率的な建物外形の追加と編集
 ### Subtitle(副題):PWAを使って新たな編集ツールの開発を試みる
 # Abstract(要旨)
