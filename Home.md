@@ -1,5 +1,5 @@
 # Title(題名)
-## OpenStreetMapにおける効率的な建物外形の追加手法の検討
+## OpenStreetMapにおける効率的な建物外形の入力手法の検討
 
 ### Subtitle(副題): PWAを使って新たな編集ツールの開発を試みる
 
