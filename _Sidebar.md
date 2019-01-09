@@ -12,5 +12,5 @@
 * [Acknowledgements(謝辞)](https://github.com/furuhashilab/BCr.map/wiki/Acknowledgements(%E8%AC%9D%E8%BE%9E))
   
 ### 作品
-* [リポジトリ](https://github.com/furuhashilab/BCr.map)
+* [BCr.map](https://github.com/furuhashilab/BCr.map)
 * [PWA](https://furuhashilab.github.io/BCr.map/)
