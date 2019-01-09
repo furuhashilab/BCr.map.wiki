@@ -5,7 +5,7 @@
 # Abstract(要旨)
 このリポジトリ「furuhashilab/BCr.map」のWikiには、青山学院大学 地球社会共生学部 古橋研究室の学生である私が、OpenStreetMapにおける建物のデータ量を時系列とエリア別に分析し、建物データの不足について問題提起をする。そしてOpenStreetMapのデータ編集履歴と編集ツールを比較して、既存の有名なOpenStreetMapの編集ツールを紹介する。そこから新しいOpenStreetMapの編集ツールの必要性を提案し、実際にプロトタイプを作成し、他の既存の編集ツールと比較し分析する。
 
-
+---
 
 ### 論文
 * [Introduction(導入)](https://github.com/furuhashilab/BCr.map/wiki/Introduction(%E5%B0%8E%E5%85%A5))
@@ -15,7 +15,9 @@
 * [Conclusion(まとめ)](https://github.com/furuhashilab/BCr.map/wiki/Conclusion(%E3%81%BE%E3%81%A8%E3%82%81))
 * [References(参考文献)](https://github.com/furuhashilab/BCr.map/wiki/References(%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE))
 * [Acknowledgements(謝辞)](https://github.com/furuhashilab/BCr.map/wiki/Acknowledgements(%E8%AC%9D%E8%BE%9E))
-  
+
+---
+
 ### 作品
 * [BCr.map(PWA)](https://furuhashilab.github.io/BCr.map/)
 * [BCr.map(Repository)](https://github.com/furuhashilab/BCr.map)
