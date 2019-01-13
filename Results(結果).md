@@ -2,7 +2,7 @@
 　実験結果は下のグラフである。また実験中のパソコンのディスプレイを録画した動画を下記のリンクから見ることができる。
 
 ![Results3](https://user-images.githubusercontent.com/13360878/50900407-6d9a0a00-1458-11e9-8449-adb0218cbcb3.png)
-* Fig.1 iD Editor、JOSM、BCr.mapの3つの編集ツールを用いた建物入力作業時間 計測結果
+Fig.1 iD Editor、JOSM、BCr.mapの3つの編集ツールを用いた建物入力作業時間 計測結果
 
 * [iD Editorの実験動画](https://youtu.be/kFLYZT6CSWg)
 * [JOSMの実験動画](https://youtu.be/bF5IUjpk95Y)
