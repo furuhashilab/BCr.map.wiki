@@ -1,7 +1,6 @@
 ### 6.1 参考文献
 
 [参考文献リスト](https://docs.google.com/spreadsheets/d/1dWsWkTzj1CRFqlJrX3B6ZoF0VIulMDeBm0L2XxbNqp8)
-
 1.　ウェブサイト-著者:Geoff Boeing(2018)-[City Street Orientations around the World](https://geoffboeing.com/2018/07/city-street-orientations-world/)
 1. ウェブサイト-著者:SimonPoole(2017)-[OpenStreetMap Community Statistics Revisited](https://www.openstreetmap.org/user/SimonPoole/diary/40246)
 1. ウェブサイト-著者:OpenStreetMap Japan(2019)-[OpenStreetMap Japan 自由な地図をみんなの手に](https://openstreetmap.jp/)
