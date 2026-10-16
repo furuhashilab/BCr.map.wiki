@@ -1,5 +1,5 @@
 # Efficient Methods for Adding Building Footprints to OpenStreetMap 
-## ### Development of a Cross-Platform Editing Tool Using a Progressive Web App
+## Development of a Cross-Platform Editing Tool Using a Progressive Web App
 
 Ayame Otsuki  
 10th January 2019  
