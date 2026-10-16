@@ -234,8 +234,7 @@ Integration of Background Map Layer Selection: Allowing users to switch and conf
 Keyboard Shortcut Integration for Adding Buildings: Minimizing cursor travel time and maximizing input velocity on PCs.  
 Automatic Interpretation of Road Alignment Baselines: Automatically analyzing the baseline vectors of road networks within the display view to render building outlines pre-optimized to corresponding angles.  
 
-
-## References 
+## References
 
 ### 6.1 References
 
@@ -271,8 +270,7 @@ Seto, T. (2014). Sharing Geospatial Information of Agricultural, Mountainous, an
 [Books]  
 Kataoka, Y. (2016). "こんなにスゴイ! 地図作りの現場” [It’s This Amazing! The Frontlines of Mapmaking.]  
 
-
-## Acknowledgements 
+## Acknowledgements
 
 ### 7.1 Acknowledgements
 
