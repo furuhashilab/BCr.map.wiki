@@ -5,7 +5,8 @@ Ayame Otsuki
 10th January 2019  
 
 
-## Abstract 
+
+## Abstract
 
 This study focuses on the OpenStreetMap (OSM) platform to analyze the distribution of existing building data, confirming that building data is still lacking in Japan, even within Densely Inhabited Districts (DIDs). Furthermore, as exemplified by crisis mapping, developing countries suffer from a scarcity of such building information, prompting numerous map volunteers to continuously input building data, particularly in Africa and Asia. Focusing on this lack of sufficient building data both in Japan and globally, this research proposes and implements an efficient method for inputting building outlines.  
 
