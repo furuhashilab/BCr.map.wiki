@@ -10,7 +10,7 @@
 * [References(参考文献)](https://github.com/furuhashilab/BCr.map/wiki/References(%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE))
 * [Acknowledgements(謝辞)](https://github.com/furuhashilab/BCr.map/wiki/Acknowledgements(%E8%AC%9D%E8%BE%9E))
 
-*** [Thesis in Englise](https://github.com/furuhashilab/BCr.map/wiki/Thesis-English-version)**
+** * [Thesis in Englise](https://github.com/furuhashilab/BCr.map/wiki/Thesis-English-version)**
   
 ### 作品
 * [BCr.map(PWA)](https://furuhashilab.github.io/BCr.map/)
