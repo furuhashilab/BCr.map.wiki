@@ -1,6 +1,6 @@
 ## [Home](https://github.com/furuhashilab/BCr.map/wiki)
 
-* **[Thesis English version](https://github.com/furuhashilab/BCr.map/wiki/Thesis-English-version)**
+* **[Thesis - English version](https://github.com/furuhashilab/BCr.map/wiki/Thesis-English-version)**
 
 ### 論文
 * [Title(題名)＆Abstract(概要)](https://github.com/furuhashilab/BCr.map/wiki)
